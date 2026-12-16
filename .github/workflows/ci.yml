@@ -5,7 +5,7 @@ on: [push]
 jobs:
   build:
 
-    runs-on: macos-26
+    runs-on: macarm-macos-26-parity
 
     steps:
     - uses: actions/checkout@v4
